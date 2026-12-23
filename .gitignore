@@ -1,0 +1,9 @@
+# cobalt-julian/nvim-setup
+lazy-lock.json
+.DS_Store
+.pytest_cache/
+.vscode/
+coverage/
+.direnv/
+.env.local
+*.log
